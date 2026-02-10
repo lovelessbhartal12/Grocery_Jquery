@@ -1,5 +1,5 @@
 // Create Form Element
-function createForm() {
+function createForm(editId, itemToEdit) {
   var $form = $("<form></form>");
 
   $form.html(`
@@ -26,7 +26,12 @@ function createForm() {
       return;
     }
 
-    addItem(value);
+    if (editId) {
+      updateItemName(value);
+    } else {
+      addItem(value);
+    }
+
     $input.val("");
   });
 
