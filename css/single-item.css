@@ -18,7 +18,7 @@
 .single-item .btn {
   cursor: pointer;
   color: #fff;
-  background: #06b6d4;
+  background: #4006d4;
   border: transparent;
   border-radius: 0.25rem;
   padding: 0.375rem 0.75rem;
@@ -30,9 +30,9 @@
 }
 
 .single-item .remove-btn {
-  background: #222;
+  background: #161414;
 }
 
 .single-item .remove-btn:hover {
-  background: #900e0e;
+  background: #d80b0b;
 }
